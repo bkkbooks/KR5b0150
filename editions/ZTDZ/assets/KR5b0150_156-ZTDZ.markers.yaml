@@ -23,6 +23,7 @@ markers:
   - {type: line-break, offset: 28, content: '', id: KR5b0150_SJB_156-070688a04}
   - {type: indent, offset: 28, content: 　, id: KR5b0150_ZTDZ_156-bkkind3}
   - {type: punctuation, offset: 33, content: (, id: KR5b0150_ZTDZ_156-bkkpn1}
+  - {type: voice, offset: 33, length: 5, name: note, id: n1}
   - {type: punctuation, offset: 36, content: /, id: KR5b0150_ZTDZ_156-bkkpn2}
   - {type: punctuation, offset: 38, content: ), id: KR5b0150_ZTDZ_156-bkkpn3}
   - {type: 'kr:newline', offset: 38, content: '
@@ -62,6 +63,7 @@ markers:
       ', id: KR5b0150_ZTDZ_156-bkkkrnewl10}
   - {type: line-break, offset: 119, content: '', id: KR5b0150_SJB_156-070688a12}
   - {type: punctuation, offset: 119, content: (, id: KR5b0150_ZTDZ_156-bkkpn4}
+  - {type: voice, offset: 119, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 120, content: ), id: KR5b0150_ZTDZ_156-bkkpn5}
   - {type: 'kr:newline', offset: 124, content: '
 
@@ -122,6 +124,7 @@ markers:
       ', id: KR5b0150_ZTDZ_156-bkkkrnewl24}
   - {type: line-break, offset: 288, content: '', id: KR5b0150_SJB_156-070688b05}
   - {type: punctuation, offset: 300, content: (, id: KR5b0150_ZTDZ_156-bkkpn6}
+  - {type: voice, offset: 300, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 302, content: ), id: KR5b0150_ZTDZ_156-bkkpn7}
   - {type: 'kr:newline', offset: 302, content: '
 
@@ -653,6 +656,7 @@ markers:
       ', id: KR5b0150_ZTDZ_156-bkkkrnewl147}
   - {type: line-break, offset: 2046, content: '', id: KR5b0150_SJB_156-070690b08}
   - {type: punctuation, offset: 2058, content: (, id: KR5b0150_ZTDZ_156-bkkpn8}
+  - {type: voice, offset: 2058, length: 2, name: note, id: n4}
   - {type: punctuation, offset: 2060, content: ), id: KR5b0150_ZTDZ_156-bkkpn9}
   - {type: 'kr:newline', offset: 2060, content: '
 
@@ -679,4 +683,4 @@ markers:
 
       ', id: KR5b0150_ZTDZ_156-bkkp8}
   back: []
-hash: sha256:3be95cf02990b4a68cb237a3e4ade3528f55f56962664979cdc2541d6f912427
+hash: sha256:0b6c617a9ed397faff1a232de47bdffd9dbf6ace91f7b9f6847482d4a5f003a6

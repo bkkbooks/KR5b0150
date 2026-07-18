@@ -23,6 +23,7 @@ markers:
   - {type: line-break, offset: 28, content: '', id: KR5b0150_HFL_068-001a04}
   - {type: indent, offset: 28, content: 　, id: KR5b0150_HFL_068-bkkind3}
   - {type: punctuation, offset: 33, content: (, id: KR5b0150_HFL_068-bkkpn1}
+  - {type: voice, offset: 33, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 35, content: /, id: KR5b0150_HFL_068-bkkpn2}
   - {type: punctuation, offset: 37, content: ), id: KR5b0150_HFL_068-bkkpn3}
   - {type: 'kr:newline', offset: 37, content: '
@@ -232,6 +233,7 @@ markers:
       ', id: KR5b0150_HFL_068-bkkkrnewl52}
   - {type: line-break, offset: 587, content: '', id: KR5b0150_HFL_068-003a09}
   - {type: punctuation, offset: 599, content: (, id: KR5b0150_HFL_068-bkkpn4}
+  - {type: voice, offset: 599, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 601, content: ), id: KR5b0150_HFL_068-bkkpn5}
   - {type: 'kr:newline', offset: 601, content: '
 
@@ -379,6 +381,7 @@ markers:
       ', id: KR5b0150_HFL_068-bkkkrnewl88}
   - {type: line-break, offset: 1108, content: '', id: KR5b0150_HFL_068-005a01}
   - {type: punctuation, offset: 1113, content: (, id: KR5b0150_HFL_068-bkkpn6}
+  - {type: voice, offset: 1113, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 1114, content: ), id: KR5b0150_HFL_068-bkkpn7}
   - {type: 'kr:newline', offset: 1125, content: '
 
@@ -917,6 +920,7 @@ markers:
       ', id: KR5b0150_HFL_068-bkkkrnewl220}
   - {type: line-break, offset: 2959, content: '', id: KR5b0150_HFL_068-011a01}
   - {type: punctuation, offset: 2971, content: (, id: KR5b0150_HFL_068-bkkpn8}
+  - {type: voice, offset: 2971, length: 2, name: note, id: n4}
   - {type: punctuation, offset: 2973, content: ), id: KR5b0150_HFL_068-bkkpn9}
   - {type: 'kr:newline', offset: 2973, content: '
 
@@ -988,4 +992,4 @@ markers:
 
       ', id: KR5b0150_HFL_068-bkkkrnewl241}
   back: []
-hash: sha256:672f0d0e6dae04735eb1ca0c109a14240bdbc5685ac2c0e87289f8f9ee63d069
+hash: sha256:82e376fc908a769a5c963e423ad003a73d3f341232d11ff6b94ae408ded2a8be

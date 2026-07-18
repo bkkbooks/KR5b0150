@@ -23,6 +23,7 @@ markers:
   - {type: line-break, offset: 28, content: '', id: KR5b0150_HFL_100-001a04}
   - {type: indent, offset: 28, content: 　, id: KR5b0150_HFL_100-bkkind3}
   - {type: punctuation, offset: 33, content: (, id: KR5b0150_HFL_100-bkkpn1}
+  - {type: voice, offset: 33, length: 5, name: note, id: n1}
   - {type: punctuation, offset: 36, content: /, id: KR5b0150_HFL_100-bkkpn2}
   - {type: punctuation, offset: 38, content: ), id: KR5b0150_HFL_100-bkkpn3}
   - {type: 'kr:newline', offset: 38, content: '
@@ -632,6 +633,7 @@ markers:
   - {type: line-break, offset: 1791, content: '', id: KR5b0150_HFL_100-007b09}
   - {type: indent, offset: 1791, content: 　, id: KR5b0150_HFL_100-bkkind17}
   - {type: punctuation, offset: 1791, content: (, id: KR5b0150_HFL_100-bkkpn4}
+  - {type: voice, offset: 1791, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 1792, content: ), id: KR5b0150_HFL_100-bkkpn5}
   - {type: 'kr:newline', offset: 1798, content: '
 
@@ -647,6 +649,7 @@ markers:
   - {type: line-break, offset: 1804, content: '', id: KR5b0150_HFL_100-008a01}
   - {type: indent, offset: 1804, content: 　, id: KR5b0150_HFL_100-bkkind18}
   - {type: punctuation, offset: 1804, content: (, id: KR5b0150_HFL_100-bkkpn6}
+  - {type: voice, offset: 1804, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 1805, content: ), id: KR5b0150_HFL_100-bkkpn7}
   - {type: 'kr:newline', offset: 1811, content: '
 
@@ -658,6 +661,7 @@ markers:
   - {type: line-break, offset: 1817, content: '', id: KR5b0150_HFL_100-008a03}
   - {type: indent, offset: 1817, content: 　, id: KR5b0150_HFL_100-bkkind19}
   - {type: punctuation, offset: 1817, content: (, id: KR5b0150_HFL_100-bkkpn8}
+  - {type: voice, offset: 1817, length: 1, name: note, id: n4}
   - {type: punctuation, offset: 1818, content: ), id: KR5b0150_HFL_100-bkkpn9}
   - {type: 'kr:newline', offset: 1824, content: '
 
@@ -1009,4 +1013,4 @@ markers:
 
       ', id: KR5b0150_HFL_100-bkkkrnewl243}
   back: []
-hash: sha256:7da6a039d6fcc6189679d582687688ce258f30439949b4967e10b6fa7fd3b2ba
+hash: sha256:38ce0e5f2d440e0eee8ec26c1f656158e2ac08a5dcdac55439b1cdf237e18402

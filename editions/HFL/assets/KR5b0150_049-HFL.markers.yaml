@@ -23,6 +23,7 @@ markers:
   - {type: line-break, offset: 28, content: '', id: KR5b0150_HFL_049-001a04}
   - {type: indent, offset: 28, content: 　, id: KR5b0150_HFL_049-bkkind3}
   - {type: punctuation, offset: 33, content: (, id: KR5b0150_HFL_049-bkkpn1}
+  - {type: voice, offset: 33, length: 5, name: note, id: n1}
   - {type: punctuation, offset: 36, content: /, id: KR5b0150_HFL_049-bkkpn2}
   - {type: punctuation, offset: 38, content: ), id: KR5b0150_HFL_049-bkkpn3}
   - {type: 'kr:newline', offset: 38, content: '
@@ -70,6 +71,7 @@ markers:
       ', id: KR5b0150_HFL_049-bkkkrnewl13}
   - {type: line-break, offset: 123, content: '', id: KR5b0150_HFL_049-001b03}
   - {type: punctuation, offset: 123, content: (, id: KR5b0150_HFL_049-bkkpn4}
+  - {type: voice, offset: 123, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 124, content: ), id: KR5b0150_HFL_049-bkkpn5}
   - {type: 'kr:newline', offset: 128, content: '
 
@@ -448,6 +450,7 @@ markers:
       ', id: KR5b0150_HFL_049-bkkkrnewl106}
   - {type: line-break, offset: 1391, content: '', id: KR5b0150_HFL_049-005b08}
   - {type: punctuation, offset: 1391, content: (, id: KR5b0150_HFL_049-bkkpn6}
+  - {type: voice, offset: 1391, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 1392, content: ), id: KR5b0150_HFL_049-bkkpn7}
   - {type: 'kr:newline', offset: 1396, content: '
 
@@ -526,6 +529,7 @@ markers:
       ', id: KR5b0150_HFL_049-bkkkrnewl125}
   - {type: line-break, offset: 1626, content: '', id: KR5b0150_HFL_049-006b05}
   - {type: punctuation, offset: 1626, content: (, id: KR5b0150_HFL_049-bkkpn8}
+  - {type: voice, offset: 1626, length: 1, name: note, id: n4}
   - {type: punctuation, offset: 1627, content: ), id: KR5b0150_HFL_049-bkkpn9}
   - {type: 'kr:newline', offset: 1631, content: '
 
@@ -810,4 +814,4 @@ markers:
 
       ', id: KR5b0150_HFL_049-bkkkrnewl197}
   back: []
-hash: sha256:bffc0eac3da59c1f0db3eddf4e16c1489f8619e75b9a5fbb53cc7483f24190fa
+hash: sha256:3f2eba80b502a7cdfc0a4c3ee386eff9e3d005a5c9a53f9e347653595c97a2d1

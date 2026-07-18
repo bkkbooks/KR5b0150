@@ -9,6 +9,7 @@ markers:
   - {type: page-break, offset: 0, content: '', id: KR5b0150_SJB_194-080001a, image: sjb/08/080001a.png}
   - {type: substitution, offset: 1, original: 寳, replacement: 寶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16794}}
   - {type: punctuation, offset: 15, content: (, id: KR5b0150_krp_194-bkkpn1}
+  - {type: 'voice:problem', offset: 15, length: 0, id: KR5b0150_bkk_194-bkkvprob1, source: parens, bucket: front, code: unmatched-open, message: unmatched '(' at offset 15}
   - {type: punctuation, offset: 21, content: /, id: KR5b0150_krp_194-bkkpn2}
   body:
   - {type: punctuation, offset: 0, content: ), id: KR5b0150_krp_194-bkkpn1}
@@ -17,6 +18,7 @@ markers:
       ', id: KR5b0150_krp_194-bkkkrnewl1}
   - {type: line-break, offset: 0, content: '', id: KR5b0150_HFL_194-001a02}
   - {type: indent, offset: 0, content: 　　　, id: KR5b0150_krp_194-bkkind1}
+  - {type: 'voice:problem', offset: 0, length: 0, id: KR5b0150_bkk_194-bkkvprob2, source: parens, bucket: body, code: stray-close, message: unexpected ')' at offset 0 with no matching '('}
   - {type: substitution, offset: 8, original: 眞, replacement: 真, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19545}}
   - {type: substitution, offset: 10, original: 寗, replacement: 寧, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19885}}
   - {type: substitution, offset: 12, original: 眞, replacement: 真, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19545}}
@@ -1156,4 +1158,4 @@ markers:
 
       ', id: KR5b0150_krp_194-bkkkrnewl241}
   back: []
-hash: sha256:67737f688c5e611f78a4364843b8fd80caa45ba4ef6d15a83f8407b9b06406c0
+hash: sha256:8a5ef8625993b6511224217c626f6f19f2b7bc02dd3a0442491ec5eca5ef6d9a

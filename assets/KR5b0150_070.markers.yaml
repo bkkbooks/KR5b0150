@@ -2123,6 +2123,7 @@ markers:
       ', id: KR5b0150_krp_070-bkkkrnewl412}
   - {type: line-break, offset: 4849, content: '', id: KR5b0150_HFL_070-019b06}
   - {type: punctuation, offset: 4849, content: (, id: KR5b0150_krp_070-bkkpn1}
+  - {type: voice, offset: 4849, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 4850, content: ), id: KR5b0150_krp_070-bkkpn2}
   - {type: substitution, offset: 4856, original: 炁, replacement: 氣, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19387}}
   - {type: substitution, offset: 4860, original: 眞, replacement: 真, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19545}}
@@ -2143,6 +2144,7 @@ markers:
   - {type: substitution, offset: 4902, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: substitution, offset: 4903, original: 眞, replacement: 真, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19545}}
   - {type: punctuation, offset: 4905, content: (, id: KR5b0150_krp_070-bkkpn3}
+  - {type: voice, offset: 4905, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 4906, content: ), id: KR5b0150_krp_070-bkkpn4}
   - {type: substitution, offset: 4910, original: 𩔖, replacement: 類, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19628}}
   - {type: substitution, offset: 4915, original: 輙, replacement: 輒, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-18316}}
@@ -2167,6 +2169,7 @@ markers:
       ', id: KR5b0150_krp_070-bkkkrnewl419}
   - {type: line-break, offset: 4951, content: '', id: KR5b0150_HFL_070-020a02}
   - {type: punctuation, offset: 4967, content: (, id: KR5b0150_krp_070-bkkpn5}
+  - {type: voice, offset: 4967, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 4968, content: ), id: KR5b0150_krp_070-bkkpn6}
   - {type: 'kr:newline', offset: 4968, content: '
 
@@ -2256,4 +2259,4 @@ markers:
 
       ', id: KR5b0150_krp_070-bkkkrnewl439}
   back: []
-hash: sha256:7120281034859b7bb192838b89b86622cd9144d65690f6b44cbba88221be505b
+hash: sha256:0d13873964e4728bbeeae42c0581e99a4ee0db413d5ca5d84b583c68822ebb66

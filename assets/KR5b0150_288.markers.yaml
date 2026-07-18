@@ -27,6 +27,7 @@ markers:
   - {type: line-break, offset: 28, content: '', id: KR5b0150_HFL_288-001a04}
   - {type: indent, offset: 28, content: 　, id: KR5b0150_krp_288-bkkind3}
   - {type: punctuation, offset: 33, content: (, id: KR5b0150_krp_288-bkkpn1}
+  - {type: voice, offset: 33, length: 6, name: note, id: n1}
   - {type: punctuation, offset: 39, content: ), id: KR5b0150_krp_288-bkkpn2}
   - {type: 'kr:newline', offset: 39, content: '
 
@@ -78,6 +79,7 @@ markers:
   - {type: substitution, offset: 132, original: 吿, replacement: 告, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19642}}
   - {type: punctuation, offset: 134, content: (, id: KR5b0150_krp_288-bkkpn3}
   - {type: substitution, offset: 134, original: 黄, replacement: 黃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20825}}
+  - {type: voice, offset: 134, length: 10, name: note, id: n2}
   - {type: punctuation, offset: 139, content: /, id: KR5b0150_krp_288-bkkpn4}
   - {type: punctuation, offset: 144, content: ), id: KR5b0150_krp_288-bkkpn5}
   - {type: 'kr:newline', offset: 144, content: '
@@ -1129,6 +1131,7 @@ markers:
   - {type: line-break, offset: 2409, content: '', id: KR5b0150_HFL_288-010b06}
   - {type: indent, offset: 2409, content: 　　　, id: KR5b0150_krp_288-bkkind68}
   - {type: punctuation, offset: 2415, content: (, id: KR5b0150_krp_288-bkkpn6}
+  - {type: voice, offset: 2415, length: 4, name: note, id: n3}
   - {type: punctuation, offset: 2419, content: ), id: KR5b0150_krp_288-bkkpn7}
   - {type: 'kr:newline', offset: 2419, content: '
 
@@ -2202,4 +2205,4 @@ markers:
 
       ', id: KR5b0150_krp_288-bkkkrnewl439}
   back: []
-hash: sha256:e02a515746db3e0a292b9104d33aa5eea83e4ed73a85b450294c21798e165040
+hash: sha256:ce05c8dbfaef931a7d2a5a06588282aab06a211ae6b89dead3d991e45a340da9

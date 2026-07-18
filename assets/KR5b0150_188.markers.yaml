@@ -30,6 +30,7 @@ markers:
   - {type: line-break, offset: 28, content: '', id: KR5b0150_HFL_188-001a04}
   - {type: indent, offset: 28, content: 　, id: KR5b0150_krp_188-bkkind3}
   - {type: punctuation, offset: 33, content: (, id: KR5b0150_krp_188-bkkpn1}
+  - {type: voice, offset: 33, length: 7, name: note, id: n1}
   - {type: punctuation, offset: 37, content: /, id: KR5b0150_krp_188-bkkpn2}
   - {type: punctuation, offset: 40, content: ), id: KR5b0150_krp_188-bkkpn3}
   - {type: 'kr:newline', offset: 40, content: '
@@ -87,6 +88,7 @@ markers:
   - {type: substitution, offset: 122, original: 眞, replacement: 真, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19545}}
   - {type: substitution, offset: 126, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: punctuation, offset: 129, content: (, id: KR5b0150_krp_188-bkkpn4}
+  - {type: voice, offset: 129, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 130, content: ), id: KR5b0150_krp_188-bkkpn5}
   - {type: substitution, offset: 133, original: 眞, replacement: 真, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19545}}
   - {type: 'kr:newline', offset: 134, content: '
@@ -152,6 +154,7 @@ markers:
       ', id: KR5b0150_krp_188-bkkkrnewl26}
   - {type: line-break, offset: 276, content: '', id: KR5b0150_HFL_188-002a05}
   - {type: punctuation, offset: 282, content: (, id: KR5b0150_krp_188-bkkpn6}
+  - {type: voice, offset: 282, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 284, content: ), id: KR5b0150_krp_188-bkkpn7}
   - {type: 'kr:newline', offset: 284, content: '
 
@@ -768,4 +771,4 @@ markers:
 
       ', id: KR5b0150_krp_188-bkkkrnewl153}
   back: []
-hash: sha256:443da8223600a56346c04675e3df148db8818e05ea147b3c45e9dba849a54e38
+hash: sha256:6cf3ff50431897b56fa6e8bbb1204784574372b7480d50d59f6fa017bd14e3b8

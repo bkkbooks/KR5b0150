@@ -23,6 +23,7 @@ markers:
   - {type: line-break, offset: 28, content: '', id: KR5b0150_HFL_168-001a04}
   - {type: indent, offset: 28, content: 　, id: KR5b0150_HFL_168-bkkind3}
   - {type: punctuation, offset: 33, content: (, id: KR5b0150_HFL_168-bkkpn1}
+  - {type: voice, offset: 33, length: 5, name: note, id: n1}
   - {type: punctuation, offset: 36, content: /, id: KR5b0150_HFL_168-bkkpn2}
   - {type: punctuation, offset: 38, content: ), id: KR5b0150_HFL_168-bkkpn3}
   - {type: 'kr:newline', offset: 38, content: '
@@ -128,6 +129,7 @@ markers:
       ', id: KR5b0150_HFL_168-bkkkrnewl27}
   - {type: line-break, offset: 288, content: '', id: KR5b0150_HFL_168-002a06}
   - {type: punctuation, offset: 300, content: (, id: KR5b0150_HFL_168-bkkpn4}
+  - {type: voice, offset: 300, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 302, content: ), id: KR5b0150_HFL_168-bkkpn5}
   - {type: 'kr:newline', offset: 302, content: '
 
@@ -364,6 +366,7 @@ markers:
       ', id: KR5b0150_HFL_168-bkkkrnewl85}
   - {type: line-break, offset: 1099, content: '', id: KR5b0150_HFL_168-004b09}
   - {type: punctuation, offset: 1099, content: (, id: KR5b0150_HFL_168-bkkpn6}
+  - {type: voice, offset: 1099, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 1100, content: ), id: KR5b0150_HFL_168-bkkpn7}
   - {type: 'kr:newline', offset: 1104, content: '
 
@@ -692,6 +695,7 @@ markers:
       ', id: KR5b0150_HFL_168-bkkkrnewl165}
   - {type: line-break, offset: 2113, content: '', id: KR5b0150_HFL_168-008b01}
   - {type: punctuation, offset: 2125, content: (, id: KR5b0150_HFL_168-bkkpn8}
+  - {type: voice, offset: 2125, length: 2, name: note, id: n4}
   - {type: punctuation, offset: 2127, content: ), id: KR5b0150_HFL_168-bkkpn9}
   - {type: 'kr:newline', offset: 2127, content: '
 
@@ -727,4 +731,4 @@ markers:
 
       ', id: KR5b0150_HFL_168-bkkkrnewl175}
   back: []
-hash: sha256:f4089ff8672228b7215f11eabbc200223439e3cd574bae0dcb5397a07a99fd7a
+hash: sha256:2b23148acfa244c15aaacf72d5827cf4f7d365ab38715ad2be08672035358e8c

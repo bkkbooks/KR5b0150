@@ -23,6 +23,7 @@ markers:
   - {type: line-break, offset: 28, content: '', id: KR5b0150_SJB_198-080014a04}
   - {type: indent, offset: 28, content: 　, id: KR5b0150_ZTDZ_198-bkkind3}
   - {type: punctuation, offset: 33, content: (, id: KR5b0150_ZTDZ_198-bkkpn1}
+  - {type: voice, offset: 33, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 35, content: /, id: KR5b0150_ZTDZ_198-bkkpn2}
   - {type: punctuation, offset: 37, content: ), id: KR5b0150_ZTDZ_198-bkkpn3}
   - {type: 'kr:newline', offset: 37, content: '
@@ -67,6 +68,7 @@ markers:
       ', id: KR5b0150_ZTDZ_198-bkkkrnewl11}
   - {type: line-break, offset: 118, content: '', id: KR5b0150_SJB_198-080014a13}
   - {type: punctuation, offset: 126, content: (, id: KR5b0150_ZTDZ_198-bkkpn4}
+  - {type: voice, offset: 126, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 127, content: ), id: KR5b0150_ZTDZ_198-bkkpn5}
   - {type: 'kr:newline', offset: 131, content: '
 
@@ -780,6 +782,7 @@ markers:
       ', id: KR5b0150_ZTDZ_198-bkkkrnewl174}
   - {type: line-break, offset: 2426, content: '', id: KR5b0150_SJB_198-080016c16}
   - {type: punctuation, offset: 2426, content: (, id: KR5b0150_ZTDZ_198-bkkpn6}
+  - {type: voice, offset: 2426, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 2427, content: ), id: KR5b0150_ZTDZ_198-bkkpn7}
   - {type: 'kr:newline', offset: 2431, content: '
 
@@ -853,6 +856,7 @@ markers:
       ', id: KR5b0150_ZTDZ_198-bkkkrnewl190}
   - {type: line-break, offset: 2645, content: '', id: KR5b0150_SJB_198-080017a12}
   - {type: punctuation, offset: 2653, content: (, id: KR5b0150_ZTDZ_198-bkkpn8}
+  - {type: voice, offset: 2653, length: 1, name: note, id: n4}
   - {type: punctuation, offset: 2654, content: ), id: KR5b0150_ZTDZ_198-bkkpn9}
   - {type: 'kr:newline', offset: 2658, content: '
 
@@ -885,4 +889,4 @@ markers:
 
       ', id: KR5b0150_ZTDZ_198-bkkp12}
   back: []
-hash: sha256:b77c56089eb818499ff9aa6698cc4110611efbf077e3618d47c9a27feb99ad9f
+hash: sha256:59f00028ce7769adca37eafcf50ea462486bb85c557dccb5016f2e97be61aa62

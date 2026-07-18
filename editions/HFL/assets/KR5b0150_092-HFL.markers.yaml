@@ -23,6 +23,7 @@ markers:
   - {type: line-break, offset: 28, content: '', id: KR5b0150_HFL_092-001a04}
   - {type: indent, offset: 28, content: 　, id: KR5b0150_HFL_092-bkkind3}
   - {type: punctuation, offset: 33, content: (, id: KR5b0150_HFL_092-bkkpn1}
+  - {type: voice, offset: 33, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 35, content: /, id: KR5b0150_HFL_092-bkkpn2}
   - {type: punctuation, offset: 37, content: ), id: KR5b0150_HFL_092-bkkpn3}
   - {type: 'kr:newline', offset: 37, content: '
@@ -70,6 +71,7 @@ markers:
       ', id: KR5b0150_HFL_092-bkkkrnewl13}
   - {type: line-break, offset: 117, content: '', id: KR5b0150_HFL_092-001b03}
   - {type: punctuation, offset: 125, content: (, id: KR5b0150_HFL_092-bkkpn4}
+  - {type: voice, offset: 125, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 126, content: ), id: KR5b0150_HFL_092-bkkpn5}
   - {type: 'kr:newline', offset: 130, content: '
 
@@ -788,6 +790,7 @@ markers:
   - {type: line-break, offset: 2347, content: '', id: KR5b0150_HFL_092-009a10}
   - {type: indent, offset: 2347, content: 　, id: KR5b0150_HFL_092-bkkind35}
   - {type: punctuation, offset: 2357, content: (, id: KR5b0150_HFL_092-bkkpn6}
+  - {type: voice, offset: 2357, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 2358, content: ), id: KR5b0150_HFL_092-bkkpn7}
   - {type: 'kr:newline', offset: 2362, content: '
 
@@ -803,6 +806,7 @@ markers:
       ', id: KR5b0150_HFL_092-bkkkrnewl188}
   - {type: line-break, offset: 2366, content: '', id: KR5b0150_HFL_092-009b02}
   - {type: punctuation, offset: 2382, content: (, id: KR5b0150_HFL_092-bkkpn8}
+  - {type: voice, offset: 2382, length: 1, name: note, id: n4}
   - {type: punctuation, offset: 2383, content: ), id: KR5b0150_HFL_092-bkkpn9}
   - {type: 'kr:newline', offset: 2383, content: '
 
@@ -914,4 +918,4 @@ markers:
 
       ', id: KR5b0150_HFL_092-bkkkrnewl220}
   back: []
-hash: sha256:145819f80f584a193706d17c1145a8cd29936f6faae46b5b48f3af022d3d628d
+hash: sha256:015725f0242aff61ef1f77409f35f7f2563ea1f0c1d4ccc3d3af74dc4ad31d7c

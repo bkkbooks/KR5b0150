@@ -30,6 +30,7 @@ markers:
   - {type: line-break, offset: 28, content: '', id: KR5b0150_HFL_034-001a04}
   - {type: indent, offset: 28, content: 　, id: KR5b0150_krp_034-bkkind3}
   - {type: punctuation, offset: 33, content: (, id: KR5b0150_krp_034-bkkpn1}
+  - {type: voice, offset: 33, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 35, content: /, id: KR5b0150_krp_034-bkkpn2}
   - {type: punctuation, offset: 37, content: ), id: KR5b0150_krp_034-bkkpn3}
   - {type: 'kr:newline', offset: 37, content: '
@@ -56,6 +57,7 @@ markers:
       ', id: KR5b0150_krp_034-bkkkrnewl7}
   - {type: line-break, offset: 53, content: '', id: KR5b0150_HFL_034-001a08}
   - {type: punctuation, offset: 55, content: (, id: KR5b0150_krp_034-bkkpn4}
+  - {type: voice, offset: 55, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 56, content: ), id: KR5b0150_krp_034-bkkpn5}
   - {type: substitution, offset: 59, original: 寳, replacement: 寶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16794}}
   - {type: substitution, offset: 61, original: 遥, replacement: 遙, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20748}}
@@ -880,6 +882,7 @@ markers:
       ', id: KR5b0150_krp_034-bkkkrnewl179}
   - {type: line-break, offset: 2302, content: '', id: KR5b0150_HFL_034-009a04}
   - {type: punctuation, offset: 2304, content: (, id: KR5b0150_krp_034-bkkpn6}
+  - {type: voice, offset: 2304, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 2305, content: ), id: KR5b0150_krp_034-bkkpn7}
   - {type: substitution, offset: 2308, original: 寳, replacement: 寶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16794}}
   - {type: substitution, offset: 2310, original: 遥, replacement: 遙, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20748}}
@@ -1908,4 +1911,4 @@ markers:
 
       ', id: KR5b0150_krp_034-bkkkrnewl395}
   back: []
-hash: sha256:fedf60795f64bf0fe569b4d8ff46c958580b2b72c0b27299c784c5b30bf5fc11
+hash: sha256:1d00a8e3ac6167dbb34c3f9279545576e4094e1537eebedf9898741a852eef0e

@@ -23,6 +23,7 @@ markers:
   - {type: line-break, offset: 28, content: '', id: KR5b0150_SJB_024-070149a04}
   - {type: indent, offset: 28, content: 　, id: KR5b0150_ZTDZ_024-bkkind3}
   - {type: punctuation, offset: 33, content: (, id: KR5b0150_ZTDZ_024-bkkpn1}
+  - {type: voice, offset: 33, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 35, content: /, id: KR5b0150_ZTDZ_024-bkkpn2}
   - {type: punctuation, offset: 37, content: ), id: KR5b0150_ZTDZ_024-bkkpn3}
   - {type: 'kr:newline', offset: 37, content: '
@@ -40,6 +41,7 @@ markers:
       ', id: KR5b0150_ZTDZ_024-bkkkrnewl6}
   - {type: line-break, offset: 48, content: '', id: KR5b0150_SJB_024-070149a07}
   - {type: punctuation, offset: 50, content: (, id: KR5b0150_ZTDZ_024-bkkpn4}
+  - {type: voice, offset: 50, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 51, content: ), id: KR5b0150_ZTDZ_024-bkkpn5}
   - {type: 'kr:newline', offset: 60, content: '
 
@@ -359,6 +361,7 @@ markers:
   - {type: line-break, offset: 1113, content: '', id: KR5b0150_SJB_024-070150a18}
   - {type: indent, offset: 1113, content: 　　　, id: KR5b0150_ZTDZ_024-bkkind22}
   - {type: punctuation, offset: 1113, content: (, id: KR5b0150_ZTDZ_024-bkkpn6}
+  - {type: voice, offset: 1113, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 1114, content: ), id: KR5b0150_ZTDZ_024-bkkpn7}
   - {type: 'kr:newline', offset: 1120, content: '
 
@@ -748,6 +751,7 @@ markers:
   - {type: line-break, offset: 2423, content: '', id: KR5b0150_SJB_024-070151c07}
   - {type: indent, offset: 2423, content: 　　　, id: KR5b0150_ZTDZ_024-bkkind29}
   - {type: punctuation, offset: 2423, content: (, id: KR5b0150_ZTDZ_024-bkkpn8}
+  - {type: voice, offset: 2423, length: 1, name: note, id: n4}
   - {type: punctuation, offset: 2424, content: ), id: KR5b0150_ZTDZ_024-bkkpn9}
   - {type: paragraph-break, offset: 2430, content: '
 
@@ -771,4 +775,4 @@ markers:
 
       ', id: KR5b0150_ZTDZ_024-bkkp10}
   back: []
-hash: sha256:bc77ace05cf7fe4c4390684479a382db0c6bbb58fb290b17e3fab94206591ee4
+hash: sha256:33a5cd4df478156281146468be3d37df0bb4789c6e6ec26e5af397742d25aaba

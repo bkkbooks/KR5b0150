@@ -23,6 +23,7 @@ markers:
   - {type: line-break, offset: 28, content: '', id: KR5b0150_SJB_049-070243c04}
   - {type: indent, offset: 28, content: 　, id: KR5b0150_ZTDZ_049-bkkind3}
   - {type: punctuation, offset: 33, content: (, id: KR5b0150_ZTDZ_049-bkkpn1}
+  - {type: voice, offset: 33, length: 5, name: note, id: n1}
   - {type: punctuation, offset: 36, content: /, id: KR5b0150_ZTDZ_049-bkkpn2}
   - {type: punctuation, offset: 38, content: ), id: KR5b0150_ZTDZ_049-bkkpn3}
   - {type: 'kr:newline', offset: 38, content: '
@@ -67,6 +68,7 @@ markers:
       ', id: KR5b0150_ZTDZ_049-bkkkrnewl11}
   - {type: line-break, offset: 123, content: '', id: KR5b0150_SJB_049-070243c13}
   - {type: punctuation, offset: 123, content: (, id: KR5b0150_ZTDZ_049-bkkpn4}
+  - {type: voice, offset: 123, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 124, content: ), id: KR5b0150_ZTDZ_049-bkkpn5}
   - {type: 'kr:newline', offset: 128, content: '
 
@@ -433,6 +435,7 @@ markers:
       ', id: KR5b0150_ZTDZ_049-bkkkrnewl96}
   - {type: line-break, offset: 1391, content: '', id: KR5b0150_SJB_049-070245a18}
   - {type: punctuation, offset: 1391, content: (, id: KR5b0150_ZTDZ_049-bkkpn6}
+  - {type: voice, offset: 1391, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 1392, content: ), id: KR5b0150_ZTDZ_049-bkkpn7}
   - {type: 'kr:newline', offset: 1396, content: '
 
@@ -508,6 +511,7 @@ markers:
       ', id: KR5b0150_ZTDZ_049-bkkkrnewl113}
   - {type: line-break, offset: 1626, content: '', id: KR5b0150_SJB_049-070245b15}
   - {type: punctuation, offset: 1626, content: (, id: KR5b0150_ZTDZ_049-bkkpn8}
+  - {type: voice, offset: 1626, length: 1, name: note, id: n4}
   - {type: punctuation, offset: 1627, content: ), id: KR5b0150_ZTDZ_049-bkkpn9}
   - {type: 'kr:newline', offset: 1631, content: '
 
@@ -762,4 +766,4 @@ markers:
 
       ', id: KR5b0150_ZTDZ_049-bkkp10}
   back: []
-hash: sha256:4c6205a63932dd030e70fc650d9f72043b9d2fbb67c47cffafc5064a7a0bd1d2
+hash: sha256:50d602c729d042d3804228ee1d292304263ef9476bc1bf6b5b75a76eb44e3a28

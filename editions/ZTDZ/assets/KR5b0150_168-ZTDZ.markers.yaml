@@ -23,6 +23,7 @@ markers:
   - {type: line-break, offset: 28, content: '', id: KR5b0150_SJB_168-070728c04}
   - {type: indent, offset: 28, content: 　, id: KR5b0150_ZTDZ_168-bkkind3}
   - {type: punctuation, offset: 33, content: (, id: KR5b0150_ZTDZ_168-bkkpn1}
+  - {type: voice, offset: 33, length: 5, name: note, id: n1}
   - {type: punctuation, offset: 36, content: /, id: KR5b0150_ZTDZ_168-bkkpn2}
   - {type: punctuation, offset: 38, content: ), id: KR5b0150_ZTDZ_168-bkkpn3}
   - {type: 'kr:newline', offset: 38, content: '
@@ -125,6 +126,7 @@ markers:
       ', id: KR5b0150_ZTDZ_168-bkkkrnewl25}
   - {type: line-break, offset: 288, content: '', id: KR5b0150_SJB_168-070729a06}
   - {type: punctuation, offset: 300, content: (, id: KR5b0150_ZTDZ_168-bkkpn4}
+  - {type: voice, offset: 300, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 302, content: ), id: KR5b0150_ZTDZ_168-bkkpn5}
   - {type: 'kr:newline', offset: 302, content: '
 
@@ -352,6 +354,7 @@ markers:
       ', id: KR5b0150_ZTDZ_168-bkkkrnewl77}
   - {type: line-break, offset: 1099, content: '', id: KR5b0150_SJB_168-070729c19}
   - {type: punctuation, offset: 1099, content: (, id: KR5b0150_ZTDZ_168-bkkpn6}
+  - {type: voice, offset: 1099, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 1100, content: ), id: KR5b0150_ZTDZ_168-bkkpn7}
   - {type: 'kr:newline', offset: 1104, content: '
 
@@ -668,6 +671,7 @@ markers:
       ', id: KR5b0150_ZTDZ_168-bkkp8}
   - {type: line-break, offset: 2113, content: '', id: KR5b0150_SJB_168-070731a11}
   - {type: punctuation, offset: 2125, content: (, id: KR5b0150_ZTDZ_168-bkkpn8}
+  - {type: voice, offset: 2125, length: 2, name: note, id: n4}
   - {type: punctuation, offset: 2127, content: ), id: KR5b0150_ZTDZ_168-bkkpn9}
   - {type: 'kr:newline', offset: 2127, content: '
 
@@ -690,4 +694,4 @@ markers:
 
       ', id: KR5b0150_ZTDZ_168-bkkp10}
   back: []
-hash: sha256:dd5ff1022b8d9e24a09e21e7c3e32e1a6c3093023475f8978d2a99972c3091e6
+hash: sha256:8442c39bd413b3db971af67373b0ad72b9f207dd36fa88b547e44471f104c7e9

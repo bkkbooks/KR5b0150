@@ -23,6 +23,7 @@ markers:
   - {type: line-break, offset: 28, content: '', id: KR5b0150_HFL_198-001a04}
   - {type: indent, offset: 28, content: 　, id: KR5b0150_HFL_198-bkkind3}
   - {type: punctuation, offset: 33, content: (, id: KR5b0150_HFL_198-bkkpn1}
+  - {type: voice, offset: 33, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 35, content: /, id: KR5b0150_HFL_198-bkkpn2}
   - {type: punctuation, offset: 37, content: ), id: KR5b0150_HFL_198-bkkpn3}
   - {type: 'kr:newline', offset: 37, content: '
@@ -70,6 +71,7 @@ markers:
       ', id: KR5b0150_HFL_198-bkkkrnewl13}
   - {type: line-break, offset: 118, content: '', id: KR5b0150_HFL_198-001b03}
   - {type: punctuation, offset: 126, content: (, id: KR5b0150_HFL_198-bkkpn4}
+  - {type: voice, offset: 126, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 127, content: ), id: KR5b0150_HFL_198-bkkpn5}
   - {type: 'kr:newline', offset: 131, content: '
 
@@ -807,6 +809,7 @@ markers:
       ', id: KR5b0150_HFL_198-bkkkrnewl192}
   - {type: line-break, offset: 2426, content: '', id: KR5b0150_HFL_198-009b06}
   - {type: punctuation, offset: 2426, content: (, id: KR5b0150_HFL_198-bkkpn6}
+  - {type: voice, offset: 2426, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 2427, content: ), id: KR5b0150_HFL_198-bkkpn7}
   - {type: 'kr:newline', offset: 2431, content: '
 
@@ -883,6 +886,7 @@ markers:
       ', id: KR5b0150_HFL_198-bkkkrnewl210}
   - {type: line-break, offset: 2645, content: '', id: KR5b0150_HFL_198-010b02}
   - {type: punctuation, offset: 2653, content: (, id: KR5b0150_HFL_198-bkkpn8}
+  - {type: voice, offset: 2653, length: 1, name: note, id: n4}
   - {type: punctuation, offset: 2654, content: ), id: KR5b0150_HFL_198-bkkpn9}
   - {type: 'kr:newline', offset: 2658, content: '
 
@@ -918,4 +922,4 @@ markers:
 
       ', id: KR5b0150_HFL_198-bkkkrnewl219}
   back: []
-hash: sha256:86c1752fc9f8d2ae52b2982e23278b95abd909d8b548463cca75e20ab27058e5
+hash: sha256:78d88b177abb8d726d922af4a603e84f8a9e84340909304476a92cedc6c4795f
